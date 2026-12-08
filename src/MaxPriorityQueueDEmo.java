@@ -17,6 +17,6 @@ public class MaxPriorityQueueDEmo
 
         System.out.println(maxPQ.peek());       //50
         System.out.println(maxPQ.poll());       //50
-        System.out.println(maxPQ.poll());       //20
+        System.out.println(maxPQ.poll());       //20riority\
     }
 }
