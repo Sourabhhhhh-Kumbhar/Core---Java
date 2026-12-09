@@ -19,7 +19,6 @@ public class SetterMethod
             this.age = age;
         }
     }
-
     public static void main(String[] args)
     {
         SetterMethod setter = new SetterMethod();
@@ -27,6 +26,5 @@ public class SetterMethod
         //Set values through setters
         setter.setName("Sourabh");
         setter.setAge(24);
-
     }
 }
